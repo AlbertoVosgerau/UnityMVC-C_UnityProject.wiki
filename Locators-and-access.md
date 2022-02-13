@@ -7,4 +7,4 @@
 
 ## Controller
 * View access it through the attribute **Controller**
-* Can be found by other controllers through **UnityMVC.MVCApplication.Controllers.Get<ControllerType> **
+* Can be found by other controllers through UnityMVC.MVCApplication.Controllers.Get<ControllerType>
